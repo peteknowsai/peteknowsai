@@ -1,131 +1,40 @@
-# Hi there, I'm Pete 👋
+# Pete McCarthy
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=peteknowsai&label=Profile%20views&color=0e75b6&style=flat" alt="peteknowsai" /> </p>
+**I used to lead the team. Now I am the team.**
 
-## About Me
+I spent 20 years in software, most of them leading products with engineers and designers beside me. For the last four I've been building with AI, and I can take an idea from a customer conversation to working software myself.
 
-I'm passionate about AI, agent frameworks, and building innovative solutions that bridge the gap between cutting-edge AI capabilities and practical applications.
+## Things I've built
 
-Builder first, Product Manager second. I create software that solves tangible business challenges—from founding startups to modernizing critical systems.
+**[Permanent Homes](https://www.permanenthomes.org)**
+Helps rural families prepare a USDA home loan application, from a likely payment to forms ready to sign. The loan tool isn't open to the public yet.
+[See the code](https://github.com/permanent-homes/direct-loan-qualifier)
 
-## 🔥 Claude Code Mafia
+**[HomeZero](https://www.homezero.md)**
+Researches a town and the homes in it, and shows its sources.
+[See the Claude plugin](https://github.com/peteknowsai/homezero-plugin)
 
-<div align="center">
-  <h3>Leading cutting-edge AI development at <a href="https://github.com/claude-code-mafia">@claude-code-mafia</a></h3>
-  <p>Building the future of AI-assisted development with Claude</p>
-  
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/claude-code-mafia/claude-cells">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=claude-code-mafia&repo=claude-cells&theme=dark&hide_border=true" />
-        </a>
-        <br>
-        <sub><b>Living AI Cells</b></sub>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/claude-code-mafia/md-agents">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=claude-code-mafia&repo=md-agents&theme=dark&hide_border=true" />
-        </a>
-        <br>
-        <sub><b>Markdown Agents</b></sub>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/claude-code-mafia/tool-library">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=claude-code-mafia&repo=tool-library&theme=dark&hide_border=true" />
-        </a>
-        <br>
-        <sub><b>Claude CLI Tools</b></sub>
-      </td>
-    </tr>
-  </table>
-</div>
+**[Ship](https://github.com/peteknowsai/ship)**
+How I work without an engineering team. One AI model builds, another reviews, and nothing goes out until it's proven.
 
-## 📊 GitHub Stats
+**Once Upon a Blank**
+A theater show the audience helps write. Guests send in a word from their phone, and the crew gets the script, slides and cue cards.
 
-<div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=peteknowsai&show_icons=true&theme=dark&hide_border=true&hide_rank=true&count_private=true" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=peteknowsai&layout=compact&theme=dark&hide_border=true" />
-</div>
+**K Dice**
+Claude, GPT and Gemini are set up to play a dice war game against each other, and talk while they do it.
 
-## 🛠️ Tech Stack
+**heySwain**
+An assistant for one boat and its owner, on iPhone, Mac and the web.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Claude-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-</p>
+**Transparent Towns**
+Reads town agendas, drafts records requests and tracks the deadlines for residents.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>
+The last four aren't open to the public yet. There are pictures of them on [my site](https://www.peteknowsai.xyz).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-</p>
+## Before this
 
-## 🚀 Featured Projects
+- **Matter:** Serhant had written playbooks for what real estate agents' assistants do every day, like pulling comps. We went through them one by one and turned them into working AI automations, with evaluations so they'd keep improving.
+- **Checkwise:** founded a food safety company and sold it.
+- **Agilysys:** started as senior product manager on the next point-of-sale system, then directed a team of 30+.
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🤖 AI & Agent Frameworks</h3>
-      <a href="https://github.com/peteknowsai/claude-forge">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peteknowsai&repo=claude-forge&theme=dark&hide_border=true" />
-      </a>
-      <a href="https://github.com/peteknowsai/agent_svelte">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peteknowsai&repo=agent_svelte&theme=dark&hide_border=true" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <h3>🛠️ Development Tools</h3>
-      <a href="https://github.com/peteknowsai/ai-sdlc">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peteknowsai&repo=ai-sdlc&theme=dark&hide_border=true" />
-      </a>
-      <a href="https://github.com/peteknowsai/claude-habitat">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peteknowsai&repo=claude-habitat&theme=dark&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-## 📈 Current Focus
-
-- 🤖 Building practical AI agent applications
-- 🚀 Exploring AI-assisted software development workflows  
-- 🛠️ Creating tools that make AI more accessible to developers
-- 🌐 Developing Model Context Protocol (MCP) servers
-- 🔥 Leading the Claude Code Mafia organization
-
-## 📫 Let's Connect
-
-<p align="center">
-  <a href="https://www.peteknowsai.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" />
-  </a>
-  <a href="mailto:peteknowsai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://x.com/peteknowsai" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github.com/peteknowsai/peteknowsai/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-
-<p align="center">
-  <i>💡 "Building the future with AI, one agent at a time"</i>
-</p>
+[Website](https://www.peteknowsai.xyz) · [LinkedIn](https://www.linkedin.com/in/peteknowsai)
